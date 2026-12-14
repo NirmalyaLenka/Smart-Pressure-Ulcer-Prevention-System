@@ -30,6 +30,7 @@ Sensor telemetry -> intended MQTT/FastAPI backend -> WebSocket/REST clients
 FPGA risk score -> intended STM32H7/FreeRTOS controller -> intended telemetry/actuation
 ```
 
+
 The arrows describe intended interfaces in the source and are not evidence that the components have been integrated or tested together.
 
 ## Open the browser concept
