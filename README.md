@@ -88,14 +88,14 @@ No conventional `LICENSE` file is present in the checked-in root tree. Confirm l
 
 ## Maintenance & Audit
 
-- **Audit date:** 10 December 2026
-- **Latest commit reviewed:** [`fb9849f3836e98d711338baf336700fab4f53e87`](https://github.com/NirmalyaLenka/Smart-Pressure-Ulcer-Prevention-System/commit/fb9849f3836e98d711338baf336700fab4f53e87) (25 November 2026), a README-only maintenance/contact update.
-- **CI/status:** no push-triggered workflow run or commit status was returned for that commit in this audit; this does not establish that CI is absent.
+- **Audit date:** 15 December 2026
+- **Latest commit reviewed:** [`69ec708a7e04e0c70deb72346964b702fac0591d`](https://github.com/NirmalyaLenka/Smart-Pressure-Ulcer-Prevention-System/commit/69ec708a7e04e0c70deb72346964b702fac0591d) (14 December 2026), a README-only clarification that architecture arrows represent intended interfaces, not tested integration.
+- **CI/status:** no push-triggered workflow run or commit status was returned for commit `69ec708a7e04e0c70deb72346964b702fac0591d`; this does not establish that CI is absent.
 - **Verification:** documentation/source inspection only. No model training, backend tests, HDL simulation/synthesis, firmware build, hardware test, or clinical validation was run.
 - **Scope:** no source, firmware, model, or hardware behavior was changed in this audit. Existing integration and safety limitations above remain unresolved.
 
 ## Contact
 
-Maintained up to 25 November 2026.
+Maintained up to 15 December 2026.
 
 If you encounter any problems, please contact [carmodbhai@gmail.com](mailto:carmodbhai@gmail.com).
